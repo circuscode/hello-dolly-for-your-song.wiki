@@ -1,8 +1,8 @@
 _Unterstanding the Deployment_
 
-## Test Deployment
+## Continuous Deployment
 
-All commits into the master branch will be deployed to a test instance of the unmus blog automaticly. This is triggered by an Action on GitHub.
+All commits into the master branch will be deployed to a blog instance for testing automaticly. This is triggered by an Action on GitHub.
 
 ## Release Deployment
 
