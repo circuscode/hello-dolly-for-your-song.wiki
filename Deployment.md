@@ -2,7 +2,7 @@ _Unterstanding the Deployment_
 
 ## Continuous Deployment
 
-All commits into the master branch will be deployed to a blog instance for testing automaticly. This is triggered by an Action on GitHub.
+All commits into the master branch will be deployed to a wordpress instance for testing automaticly. This is triggered by an Action on GitHub.
 
 ## Release Deployment
 
