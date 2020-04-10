@@ -1,3 +1,4 @@
-Understanding Review
+_Understanding Review_
 
-All commits will be reviewed. Code Review is made by CodeFactor.
+All commits will be reviewed automaticly. 
+Code Review is made by CodeFactor.
