@@ -6,11 +6,11 @@ The master branch is the current state of development. Included features have pa
 
 ## Feature
 
-Feature branches contains dedicated features in development.
+Feature branches contain dedicated features in development.
 
 ## Bugfix
 
-Feature branches contains dedicated bugfixes in development.
+Feature branches contain dedicated bugfixes in development.
 
 ## Release
 
@@ -19,4 +19,3 @@ There is no release branch. Releases will be derived from the master branch. All
 ## Hotfix
 
 Feature branches contains dedicated hotfixes in development.
-
