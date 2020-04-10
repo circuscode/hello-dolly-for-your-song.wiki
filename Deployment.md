@@ -1,6 +1,6 @@
 _Unterstanding the Deployment_
 
-### Test Deployment
+## Test Deployment
 
 All commits into the master branch will be deployed to a test instance of the unmus blog automaticly. This is triggered by an Action on GitHub.
 
