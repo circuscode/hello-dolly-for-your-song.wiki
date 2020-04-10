@@ -2,7 +2,7 @@ _Unterstanding the Branches_
 
 ## Master
 
-The master branch is the current state of development. Included features have passed the unit test. 
+The master branch is the current state of development.
 
 ## Feature
 
