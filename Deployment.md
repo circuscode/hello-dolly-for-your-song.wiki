@@ -2,7 +2,7 @@ _Unterstanding the Deployment_
 
 ## Continuous Deployment
 
-All commits into the master branch will be deployed on the connected environments automaticly, which is processed by an Action on GitHub.
+All commits into the deployment branches will be deployed on the connected environments automaticly, which is processed by an Action on GitHub.
 
 ## WordPress Plugin Directory
 
