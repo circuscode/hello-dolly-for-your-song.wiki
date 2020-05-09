@@ -11,3 +11,7 @@ Feature branches contain dedicated features in development.
 ## Bugfix
 
 Bugfix branches contain dedicated bugfixes in development.
+
+## Deployment
+
+The deployment branches are used for deployment on environments only.
