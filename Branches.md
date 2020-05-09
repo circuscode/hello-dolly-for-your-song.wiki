@@ -2,7 +2,7 @@ _Unterstanding the Branches_
 
 ## Master
 
-The master branch is the current release of the project.
+The master branch is the current release of the plugin.
 
 ## Feature
 
