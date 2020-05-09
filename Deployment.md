@@ -4,6 +4,6 @@ _Unterstanding the Deployment_
 
 All commits into the master branch will be deployed on the connected environments automaticly, which is processed by an Action on GitHub.
 
-## Release Deployment
+## WordPress Plugin Directory
 
-If the master is ready for public release, the version-to-ship will be created manually on GitHub. The release deployment will be made with SVN in the WordPress Plugin Directory.
+Deployment in the WorkPress Plugin Directory will be processed via SVN. The Version-to-Ship will be created manually on GitHub.
