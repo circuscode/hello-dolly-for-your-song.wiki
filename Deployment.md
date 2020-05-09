@@ -6,4 +6,4 @@ All commits into the master branch will be deployed on the connected environment
 
 ## WordPress Plugin Directory
 
-Deployment in the WorkPress Plugin Directory will be processed via SVN. The Version-to-Ship will be created manually on GitHub.
+Deployment in the WordPress Plugin Directory will be processed via SVN. The Version-to-Ship will be created manually on GitHub.
