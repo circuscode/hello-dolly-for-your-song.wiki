@@ -14,7 +14,7 @@ Feature branches contain dedicated bugfixes in development.
 
 ## Hotfix
 
-There are not hotfix branches. Hotfixes are directly made with SVN into the WordPress Plugin Directory.
+There are not hotfix branches. Hotfixes will be processed with SVN in the WordPress Plugin Directory.
 
 ## Release
 
