@@ -18,4 +18,4 @@ Hotfix branches contain dedicated hotfixes in development.
 
 ## Version
 
-Version branches contain planned releases in preparation.
+Version branches are planned releases in preparation.
