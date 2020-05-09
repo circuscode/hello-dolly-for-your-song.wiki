@@ -10,12 +10,12 @@ Feature branches contain dedicated features in development.
 
 ## Bugfix
 
-Feature branches contain dedicated bugfixes in development.
+Bugfix branches contain dedicated bugfixes in development.
 
 ## Hotfix
 
 Hotfix branches contain dedicated hotfixes in development.
 
-## Release
+## Version
 
-Release branches contain planned versions in preparation.
+Version branches contain planned releases in preparation.
