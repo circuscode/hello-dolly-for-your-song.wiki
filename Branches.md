@@ -2,7 +2,7 @@ _Unterstanding the Branches_
 
 ## Master
 
-The master branch is the current state of development.
+The master branch is the current release of the project.
 
 ## Feature
 
@@ -14,12 +14,8 @@ Feature branches contain dedicated bugfixes in development.
 
 ## Hotfix
 
-There are not hotfix branches. Hotfixes will be processed with SVN in the WordPress Plugin Directory.
+Hotfix branches contain dedicated hotfixes in development.
 
 ## Release
 
-There is no release branch. Releases will be derived from the master branch. All features have passed the full integration test. Published releases can be found in the GitHub Release section.
-
-## Deployment
-
-The deployment branches are used for deployment on the environments only.
+Release branches contain planned versions in preparation.
