@@ -1,4 +1,3 @@
-_Understanding the branches._  
 _This repository follows the git-flow workflow._
 
 ## Master
